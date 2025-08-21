@@ -1,0 +1,326 @@
+/* Variáveis de Cores e Fontes */
+:root {
+    --purple-bg: #404EED;
+    --dark-blue: #23272A;
+    --light-gray: #F6F6F6;
+    --white: #FFFFFF;
+    --font-family: 'Inter', sans-serif;
+}
+
+/* Estilos Globais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family);
+    line-height: 1.6;
+    color: var(--white);
+    background-color: var(--white);
+}
+
+header {
+background-color: var(--purple-bg); /* Cor de fallback caso a imagem não carregue */
+position: relative;
+overflow: hidden; /* Garante que nada vaze para fora do header */
+display: flex;
+justify-content: center; /* Centraliza o conteúdo horizontalmente */
+align-items: center; /* Centraliza o conteúdo verticalmente */
+min-height: 270px; /* Altura mínima da seção */
+}
+
+.hero-background {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 340px;
+background-image: url('/assets/fundo\ hero.png');
+background-size: cover; /* A imagem cobre todo o espaço */
+background-position: center center; /* A imagem é centralizada */
+z-index: 1; /* Coloca a imagem atrás do conteúdo */
+}
+
+.hero-content {
+position: relative; /* Cria um contexto de posicionamento para os elementos internos */
+z-index: 2; /* Coloca o conteúdo na frente da imagem */
+text-align: center;
+color: var(--white);
+padding: 20px; /* Espaçamento interno para o conteúdo não tocar nas bordas */
+max-width: 900px; /* Largura máxima do conteúdo */
+}
+
+.hero-content h1 {
+font-size: 56px;
+font-weight: 800;
+margin-bottom: 24px;
+line-height: 1.2;
+}
+
+.hero-content p {
+font-size: 20px;
+font-weight: 400;
+margin-bottom: 24px;
+max-width: 780px;
+}
+
+.buttons {
+display: flex;
+justify-content: center; /* Centraliza os botões */
+gap: 20px;
+flex-wrap: wrap;
+margin-top: 10px;
+}
+
+.download-button, .browser-button {
+padding: 16px 32px;
+border-radius: 28px;
+font-weight: 500;
+font-size: 20px;
+cursor: pointer;
+border: none;
+display: flex;
+align-items: center;
+gap: 8px;
+transition: all 0.2s ease-in-out;
+}
+
+.download-button {
+background-color: var(--white);
+color: var(--dark-blue);
+}
+
+.download-button:hover {
+color: var(--purple-bg);
+box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+.browser-button {
+background-color: var(--dark-blue);
+color: var(--white);
+}
+
+.browser-button:hover {
+background-color: #36393f;
+box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+/* Estilos das Seções de Conteúdo (Features) */
+.feature-section {
+    padding: 80px 20px;
+}
+
+.feature-section:nth-of-type(odd) {
+    background-color: var(--white);
+    color: var(--dark-blue);
+}
+
+.feature-section:nth-of-type(even) {
+    background-color: var(--light-gray);
+    color: var(--dark-blue);
+}
+
+.feature-content-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+
+.feature-image {
+    flex: 1;
+    max-width: 600px;
+}
+
+.feature-image img {
+    width: 100%;
+    height: auto;
+}
+
+.feature-text {
+    flex: 1;
+}
+
+.feature-text h2 {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 24px;
+}
+
+.feature-text p {
+    font-size: 20px;
+}
+
+/* Estilos da Seção de Chamada para Ação (CTA) */
+.cta-section {
+    background-color: var(--dark-blue);
+    padding: 80px 20px;
+    color: var(--white);
+    text-align: center;
+}
+
+.cta-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.cta-content h2 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 24px;
+}
+
+.cta-content p {
+    font-size: 20px;
+    margin-bottom: 40px;
+}
+
+.cta-image img {
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Estilos do Rodapé (Footer) */
+footer {
+    background-color: var(--dark-blue);
+    color: var(--white);
+    padding: 80px 20px 40px;
+    text-align: center;
+}
+
+.footer-cta {
+    border-bottom: 2px solid #3c3f46;
+    padding-bottom: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-title {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.footer-download-button {
+    background-color: var(--purple-bg);
+    color: var(--white);
+    padding: 16px 32px;
+    border-radius: 28px;
+    font-weight: 500;
+    font-size: 20px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.footer-download-button:hover {
+    background-color: #5865f2;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-between;
+    text-align: left;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.footer-links-column {
+    flex-basis: 200px;
+    flex-grow: 1;
+}
+
+.column-title {
+    color: var(--purple-bg);
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: var(--white);
+    font-size: 14px;
+    transition: text-decoration 0.2s;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 40px auto 0;
+    padding-top: 20px;
+    border-top: 2px solid #3c3f46;
+}
+
+.footer-logo img {
+    height: 30px;
+}
+
+.footer-register-button {
+    background-color: var(--purple-bg);
+    color: var(--white);
+    padding: 12px 24px;
+    border: none;
+    border-radius: 20px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.footer-register-button:hover {
+    background-color: #5865f2;
+}
+
+/* Responsividade - Seções de Conteúdo */
+@media (max-width: 992px) {
+    .feature-content-container {
+        flex-direction: column;
+        gap: 40px;
+        text-align: center;
+    }
+}
+
+/* Responsividade - Seção CTA */
+@media (max-width: 768px) {
+    .cta-content h2 {
+        font-size: 38px;
+    }
+}
+
+
+/* Responsividade do Rodapé */
+@media (max-width: 768px) {
+    .footer-links {
+        flex-direction: column;
+        text-align: center;
+    }
+    .footer-links-column {
+        margin-bottom: 20px;
+    }
+    .footer-bottom {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
